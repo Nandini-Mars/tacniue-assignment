@@ -1,0 +1,74 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "firstname": "John",
+      "lastname": "Doe",
+      "email": "john.doe@example.com",
+      "department": "Engineering"
+    },
+    {
+      "id": 2,
+      "firstname": "Jane",
+      "lastname": "Smith",
+      "email": "jane.smith@example.com",
+      "department": "Marketing"
+    },
+    {
+      "id": 3,
+      "firstname": "Alice",
+      "lastname": "Johnson",
+      "email": "alice.johnson@example.com",
+      "department": "Sales"
+    },
+    {
+      "id": 4,
+      "firstname": "Bob",
+      "lastname": "Williams",
+      "email": "bob.williams@example.com",
+      "department": "HR"
+    },
+    {
+      "id": 5,
+      "firstname": "Charlie",
+      "lastname": "Brown",
+      "email": "charlie.brown@example.com",
+      "department": "Finance"
+    },
+    {
+      "id": 6,
+      "firstname": "David",
+      "lastname": "Miller",
+      "email": "david.miller@example.com",
+      "department": "IT"
+    },
+    {
+      "id": 7,
+      "firstname": "Eve",
+      "lastname": "Davis",
+      "email": "eve.davis@example.com",
+      "department": "Operations"
+    },
+    {
+      "id": 8,
+      "firstname": "Frank",
+      "lastname": "Garcia",
+      "email": "frank.garcia@example.com",
+      "department": "Legal"
+    },
+    {
+      "id": 9,
+      "firstname": "Grace",
+      "lastname": "Martinez",
+      "email": "grace.martinez@example.com",
+      "department": "Support"
+    },
+    {
+      "id": 10,
+      "firstname": "Henry",
+      "lastname": "Wilson",
+      "email": "henry.wilson@example.com",
+      "department": "Admin"
+    }
+  ]
+}
